@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品集 - 我的博客</title>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* 作品集核心样式 */
+    .works-container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 2rem;
+    }
+
+    .works-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .works-title {
+      font-size: 2rem;
+      color: #2c3e50;
+      margin-bottom: 0.5rem;
+    }
+
+    .works-subtitle {
+      color: #7f8c8d;
+      font-size: 1rem;
+    }
+
+    /* 新增：AI爱好介绍板块样式 */
+    .ai-hobby-section {
+      background-color: #f8fbff;
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 3rem;
+      border-left: 4px solid #3498db;
+    }
+
+    .ai-hobby-title {
+      font-size: 1.4rem;
+      color: #2c3e50;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .ai-hobby-title i {
+      color: #3498db;
+      font-size: 1.6rem;
+    }
+
+    .ai-hobby-desc {
+      color: #555;
+      line-height: 1.8;
+      font-size: 0.95rem;
+    }
+
+    /* 项目卡片网格布局 */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+
+    .project-card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* 项目图片样式 - 适配网络图片，防止变形 */
+    .project-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .project-content {
+      padding: 1.5rem;
+    }
+
+    .project-title {
+      font-size: 1.2rem;
+      color: #2c3e50;
+      margin-bottom: 0.8rem;
+    }
+
+    .project-desc {
+      color: #555;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .project-tag {
+      padding: 0.2rem 0.6rem;
+      background-color: #f1f9ff;
+      color: #2980b9;
+      border-radius: 4px;
+      font-size: 0.8rem;
+    }
+
+    /* 查看详情按钮 */
+    .project-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background-color: #3498db;
+      color: #fff;
+      border-radius: 4px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: background-color 0.3s ease;
+    }
+
+    .project-btn:hover {
+      background-color: #2980b9;
+    }
+
+    /* 响应式适配 */
+    @media (max-width: 768px) {
+      .ai-hobby-section {
+        padding: 1.5rem 1rem;
+      }
+    }
+    .in{width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+
+    }
+  </style>
+</head>
+<body>
+  <!-- 导航栏 与其他页面保持一致 -->
+  <nav class="nav">
+    <a href=" " class="logo">我的博客</a >
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a >
+      <a href="list.html">文章列表</a >
+      <a href="about.html">关于我</a >
+      <a href="works.html">作品集</a >
+    </div>
+  </nav>
+
+  <!-- 作品集内容区 -->
+  <div class="works-container">
+    <div class="works-header">
+      <h1 class="works-title">我的项目作品集</h1>
+      <p class="works-subtitle">人工智能与安防领域的学习实践成果</p >
+    </div>
+
+    <!-- 新增：AI爱好介绍板块 -->
+    <div class="ai-hobby-section">
+      <h2 class="ai-hobby-title">
+        <i class="fas fa-brain"></i>
+        我与人工智能的结缘
+      </h2>
+      <p class="ai-hobby-desc">
+        从大一开始接触人工智能课程起，我便被其强大的技术魅力和在安防领域的应用潜力深深吸引。课余时间里，我不仅系统学习了深度学习、计算机视觉等核心技术，还热衷于在开源社区探索各类算法框架，尝试将YOLO、CNN等模型应用到实际的安防场景中。我始终坚信，人工智能技术能为安防领域带来革命性的升级，让「智慧安防」从概念走向现实。这些作品集里的项目，正是我在这条热爱之路上一步步摸索、实践的缩影。
+      </p >
+    </div>
+
+    <div class="projects-grid">
+      <!-- 项目1：基于YOLO的安防目标检测系统 -->
+      <div class="project-card">
+       <img class="in" src="img/lxc.jpg" alt="">
+        <div class="project-content">
+          <h3 class="project-title">基于YOLOv8的安防目标检测系统</h3>
+          <p class="project-desc">针对安防场景开发的实时目标检测系统，支持行人、车辆、可疑物品识别，可部署在监控摄像头端，具备告警联动功能。</p >
+          <div class="project-tags">
+            <span class="project-tag">YOLOv8</span>
+            <span class="project-tag">目标检测</span>
+            <span class="project-tag">安防监控</span>
+          </div>
+          <a href="#" class="project-btn">查看详情</a >
+        </div>
+      </div>
+
+      <!-- 项目2：人脸考勤与身份验证系统 -->
+      <div class="project-card">
+        <img src="img/lhm.jpg" alt="人脸考勤与身份验证系统" class="project-img">
+        <div class="project-content">
+          <h3 class="project-title">人脸考勤与身份验证系统</h3>
+          <p class="project-desc">结合OpenCV与深度学习模型实现的人脸比对系统，支持离线考勤、活体检测，适用于校园、企业等场景的身份核验。</p >
+          <div class="project-tags">
+            <span class="project-tag">OpenCV</span>
+            <span class="project-tag">人脸识别</span>
+            <span class="project-tag">考勤系统</span>
+          </div>
+          <a href="#" class="project-btn">查看详情</a >
+        </div>
+      </div>
+
+      <!-- 项目3：智能家居安防联动平台 -->
+      <div class="project-card">
+        <img src="img/jjj.jpg" alt="智能家居安防联动平台" class="project-img">
+        <div class="project-content">
+          <h3 class="project-title">智能家居安防联动平台</h3>
+          <p class="project-desc">基于物联网技术的安防平台，整合门窗传感器、烟雾报警器等设备，支持异常状态实时推送与远程控制。</p >
+          <div class="project-tags">
+            <span class="project-tag">物联网</span>
+            <span class="project-tag">智能家居</span>
+            <span class="project-tag">联动告警</span>
+          </div>
+          <a href="#" class="project-btn">查看详情</a >
+        </div>
+      </div>
+
+      <!-- 项目4：AI视频行为分析系统 -->
+      <div class="project-card">
+        <img src="img/ey.jpg" alt="AI视频行为分析系统" class="project-img">
+        <div class="project-content">
+          <h3 class="project-title">AI视频行为分析系统</h3>
+          <p class="project-desc">能够识别打架、跌倒、越界等危险行为的分析系统，基于深度学习骨架提取算法，适用于园区、商场等公共区域。</p >
+          <div class="project-tags">
+            <span class="project-tag">行为分析</span>
+            <span class="project-tag">骨架提取</span>
+            <span class="project-tag">异常检测</span>
+          </div>
+          <a href="#" class="project-btn">查看详情</a >
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 与其他页面保持一致 -->
+  <footer class="footer">
+    <p></p >
+    <div class="social-links">
+      <a href="#"><i class="fab fa-github"></i></a >
+      <a href="#"><i class="fab fa-csdn"></i></a >
+      <a href="#"><i class="fab fa-weixin"></i></a >
+    </div>
+  </footer>
+
+  <!-- 移动端汉堡菜单脚本 与其他页面保持一致 -->
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
